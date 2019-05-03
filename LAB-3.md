@@ -121,3 +121,7 @@ Compare the results of CNN and LSTM models, for the text classification and desc
 As above outputs are showing that CNN has 55% accuracy where as LSTM has 63% accuracy on same dataset for the epochs size 5.Hence LSTM has right hand compared to CNN slightly but not major change .
 
 **Video Link:** 
+[Videos for lab 3](https://drive.google.com/drive/folders/1czrzeUnm9goOW5r76sna8RyCdXjJNOOX?usp=sharing)
+
+**Reference :**
+[Keras Models](https://keras.io/scikit-learn-api/)
