@@ -1,60 +1,75 @@
 Team Details:
 
 Name: Aashish Thota
+
 Class Id: 37
 
 Name: Nikhil Sanka
+
 Class Id: 34
 
 Name: Sumanth Sanakkayala
+
 Class Id: 33
 
 
 Task 1: 
 
-Build a Sequential model using keras to implement Linear Regression
+Aim: Build a Sequential model using keras to implement Linear Regression
 
-![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/code1.PNG?raw=true)
+Approach:
 
-![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/l1.PNG?raw=true)
+* Normalized the data i.e normalized all the features in the dataset
+* Then built the basic neural network
+* Use keras Wrapper class i.e Kerasregression to apply linear regression and find the error and loss of the model.
 
-![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/l1b.PNG?raw=true)
 
-![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/code1b.PNG?raw=true)
 
 Task 2: 
 
-Implement *Logistic Regression on a Kaggle Dataset
+Aim : Implement Logistic Regression on a Kaggle Dataset
 
-![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/l2.JPG?raw=true)
+Approach :  
 
-![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/l2g.JPG?raw=true)
+* Normalized the data i.e normalized all the features in the dataset
+* Built the neural model using softmax activation function
+* plotted the loss for the model
 
-![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/l2t.JPG?raw=true)
 
 Task 3: 
 
-Implement the image classification with CNN model on Kaggle Dataset
+Aim: Implement the image classification with CNN model on Kaggle Dataset
 
-![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/code3.PNG?raw=true)
+Approach : 
 
-![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/cnn.PNG?raw=true)
+* Generated the image dataset from the images using ImageGenerator
+* ImageGenerator produces iterator object of combined training features and labels
+* Applied CNN with SGD optimizer 
+* fitted the model on the training data
 
 Task 4: 
 
- Implement the text classification with CNN model on movie reviews dataset 
+Aim: Implement the text classification with CNN model on movie reviews dataset 
 
-![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/code4.PNG?raw=true)
+Approach : 
 
-![](https://github.com/lakshmanamettu/CS5590-Python-DL-Session2/raw/master/Deep%20Learning/Lab-3/Documentation/c4.8.JPG)
+* Did word Embedding for the phrases 
+* Then built LSTM neural network
+* fitted the data onto the model
+* plotted the loss
+
 
 Task 5:
 
-Implement the text classification with LSTM model on movie reviews dataset
+Aim : Implement the text classification with LSTM model on movie reviews dataset
 
-![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/code5.PNG?raw=true)
+Appraoch: 
 
-![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/4.PNG?raw=true)
+* Did word Embedding for the phrases 
+* Then built CNN 1D neural network
+* fitted the data onto the model
+* plotted the loss
+
 
 Task 6: 
 
