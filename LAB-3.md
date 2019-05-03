@@ -80,6 +80,8 @@ Approach :
 
 ![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc3.PNG?raw=true)
 
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/cnn.PNG?raw=true)
+
 Task 4: 
 
 Aim: Implement the text classification with CNN model on movie reviews dataset 
@@ -93,7 +95,9 @@ Approach :
 
 ![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc4.PNG?raw=true)
 
-![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc4o.PNG?raw=true)
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc5o.PNG?raw=true)
+
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc5g.PNG?raw=true)
 
 Task 5:
 
@@ -108,9 +112,7 @@ Appraoch:
 
 ![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc5.PNG?raw=true)
 
-![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc5o.PNG?raw=true)
-
-![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc5g.PNG?raw=true)
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc4o.PNG?raw=true)
 
 Task 6: 
 
