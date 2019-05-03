@@ -116,4 +116,6 @@ Task 6:
 
 Compare the results of CNN and LSTM models, for the text classification and describe, which model is best for the text classification based onyour results. Tune the hyperparameters to attain good accuracy and show the results.
 
-As above outputs are showing that CNN has 98% accuracy where as LSTM has 95% accuracy on same dataset for the epochs size four.Hence CNN has right hand compared to LSTM slightly but not major change .
+As above outputs are showing that CNN has 67% accuracy where as LSTM has 55% accuracy on same dataset for the epochs size four.Hence CNN has right hand compared to LSTM slightly but not major change .
+
+Video Link: 
