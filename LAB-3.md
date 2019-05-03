@@ -23,6 +23,20 @@ Approach:
 * Then built the basic neural network
 * Use keras Wrapper class i.e Kerasregression to apply linear regression and find the error and loss of the model.
 
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc1.PNG?raw=true)
+
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc1g.PNG?raw=true)
+
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc1o.PNG?raw=true)
+
+After changing the hyper parameters
+
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc1b.PNG?raw=true)
+
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc1bg.PNG?raw=true)
+
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc1bo.PNG?raw=true)
+
 
 
 Task 2: 
@@ -35,6 +49,23 @@ Approach :
 * Built the neural model using softmax activation function
 * plotted the loss for the model
 
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc2i.PNG?raw=true)
+
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc2ii.PNG?raw=true)
+
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc2o.PNG?raw=true)
+
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc2g.PNG?raw=true)
+
+After Changing the hyper parameters
+
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc2bi.PNG?raw=true)
+
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc2bii.PNG?raw=true)
+
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc2bo.PNG?raw=true)
+
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc2bog.PNG?raw=true)
 
 Task 3: 
 
@@ -47,6 +78,8 @@ Approach :
 * Applied CNN with SGD optimizer 
 * fitted the model on the training data
 
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc3.PNG?raw=true)
+
 Task 4: 
 
 Aim: Implement the text classification with CNN model on movie reviews dataset 
@@ -58,6 +91,9 @@ Approach :
 * fitted the data onto the model
 * plotted the loss
 
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc4.PNG?raw=true)
+
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc4o.PNG?raw=true)
 
 Task 5:
 
@@ -70,6 +106,11 @@ Appraoch:
 * fitted the data onto the model
 * plotted the loss
 
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc5.PNG?raw=true)
+
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc5o.PNG?raw=true)
+
+![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc5g.PNG?raw=true)
 
 Task 6: 
 
