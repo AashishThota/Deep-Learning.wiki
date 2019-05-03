@@ -1,23 +1,23 @@
-Team Details:
+**Team Details:**
 
-Name: Aashish Thota
+**Name:** Aashish Thota
 
-Class Id: 37
+**Class Id:** 37
 
-Name: Nikhil Sanka
+**Name:** Nikhil Sanka
 
-Class Id: 34
+**Class Id:** 34
 
-Name: Sumanth Sanakkayala
+**Name:** Sumanth Sanakkayala
 
-Class Id: 33
+**Class Id:** 33
 
 
-Task 1: 
+**Task 1:** 
 
-Aim: Build a Sequential model using keras to implement Linear Regression
+**Aim:** Build a Sequential model using keras to implement Linear Regression
 
-Approach:
+**Approach:**
 
 * Normalized the data i.e normalized all the features in the dataset
 * Then built the basic neural network
@@ -39,11 +39,11 @@ After changing the hyper parameters
 
 
 
-Task 2: 
+**Task 2:** 
 
-Aim : Implement Logistic Regression on a Kaggle Dataset
+**Aim :** Implement Logistic Regression on a Kaggle Dataset
 
-Approach :  
+**Approach **:  
 
 * Normalized the data i.e normalized all the features in the dataset
 * Built the neural model using softmax activation function
@@ -67,11 +67,11 @@ After Changing the hyper parameters
 
 ![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc2bog.PNG?raw=true)
 
-Task 3: 
+**Task 3:** 
 
-Aim: Implement the image classification with CNN model on Kaggle Dataset
+**Aim:** Implement the image classification with CNN model on Kaggle Dataset
 
-Approach : 
+**Approach :** 
 
 * Generated the image dataset from the images using ImageGenerator
 * ImageGenerator produces iterator object of combined training features and labels
@@ -82,11 +82,11 @@ Approach :
 
 ![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/cnn.PNG?raw=true)
 
-Task 4: 
+**Task 4:** 
 
-Aim: Implement the text classification with CNN model on movie reviews dataset 
+**Aim**: Implement the text classification with CNN model on movie reviews dataset 
 
-Approach : 
+**Approach **: 
 
 * Did word Embedding for the phrases 
 * Then built LSTM neural network
@@ -99,11 +99,11 @@ Approach :
 
 ![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc5g.PNG?raw=true)
 
-Task 5:
+**Task 5**:
 
-Aim : Implement the text classification with LSTM model on movie reviews dataset
+**Aim** : Implement the text classification with LSTM model on movie reviews dataset
 
-Appraoch: 
+**Appraoch**: 
 
 * Did word Embedding for the phrases 
 * Then built CNN 1D neural network
@@ -114,7 +114,7 @@ Appraoch:
 
 ![](https://github.com/AashishThota/Deep-Learning/blob/master/Lab3/documentation/pc4o.PNG?raw=true)
 
-Task 6: 
+**Task 6**: 
 
 Compare the results of CNN and LSTM models, for the text classification and describe, which model is best for the text classification based onyour results. Tune the hyperparameters to attain good accuracy and show the results.
 
